@@ -238,6 +238,10 @@ app.post('/verify-otp', (req, res) => {
     res.json({ ok: true, message: 'Phone verified' });
 });
 
+
+app.get('/',(req,res)=>{
+  res.json({ message : "app is running",success: true,error: false})
+}));
 // -------------------------------------------------
 // START SERVER
 // -------------------------------------------------
