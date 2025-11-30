@@ -241,7 +241,7 @@ app.post('/verify-otp', (req, res) => {
 
 app.get('/',(req,res)=>{
   res.json({ message : "app is running",success: true,error: false})
-}));
+});
 // -------------------------------------------------
 // START SERVER
 // -------------------------------------------------
